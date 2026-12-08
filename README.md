@@ -1,46 +1,85 @@
-# Astro Starter Kit: Basics
+# SPEKTRUM
 
-```sh
-npm create astro@latest -- --template basics
+2. semester – Eksamensprojekt  
+Multimediedesigner | Erhvervsakademi København | 2026
+
+## Om projektet
+
+SPEKTRUM er et eksamensprojekt, hvor vi udvikler en digital
+løsning for et selvstændigt smykkebrand.
+
+Formålet er at skabe en hjemmeside, der formidler brandets
+visuelle identitet og håndværk gennem et digitalt smykkearkiv,
+hvor brugeren kan finde inspiration, orientere sig om
+prisestimater og henvende sig om specialdesignede smykker.
+
+## Teknologier
+
+- Astro – webframework
+- HTML – struktur og semantik
+- CSS – styling og responsivt design
+- JavaScript – interaktivitet og funktionalitet
+- Node.js – JavaScript runtime environment
+- npm – package management
+- Git og GitHub – versionsstyring og samarbejde
+- Netlify – hosting og Continuous Deployment
+
+## Installation
+
+Klon projektets repository:
+
+```bash
+git clone https://github.com/monataherzadeh/spektrum.git
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Naviger til projektmappen:
 
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
+```bash
+cd spektrum
 ```
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+Installer projektets dependencies:
 
-## 🧞 Commands
+```bash
+npm install
+```
 
-All commands are run from the root of the project, from a terminal:
+Start den lokale udviklingsserver:
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+```bash
+npm run dev
+```
 
-## 👀 Want to learn more?
+Hjemmesiden kan nu tilgås på http://localhost:4321.
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+## Kommandoer
+
+| Kommando | Funktion |
+| --- | --- |
+| `npm install` | Installerer dependencies |
+| `npm run dev` | Starter udviklingsserveren |
+| `npm run build` | Genererer et production build |
+| `npm run preview` | Viser det færdige build lokalt |
+| `npm audit` | Undersøger kendte sårbarheder |
+
+## Deployment
+
+Projektet hostes på Netlify og er konfigureret med
+Continuous Deployment gennem GitHub.
+
+Ved push til main-branchen bygges og publiceres
+hjemmesiden automatisk.
+
+Build command: `npm run build`  
+Publish directory: `dist`
+
+## Links
+
+- [Hjemmeside](https://spektrum-eksamen.netlify.app)
+- [GitHub](https://github.com/monataherzadeh/spektrum)
+
+## Udviklet af
+
+- Daria
+- Mona 
+- Sebastian
