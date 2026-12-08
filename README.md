@@ -24,44 +24,26 @@ prisestimater og henvende sig om specialdesignede smykker.
 - Git og GitHub – versionsstyring og samarbejde
 - Netlify – hosting og Continuous Deployment
 
-## Installation
+## Installation og lokal udvikling
 
-Klon projektets repository:
+Projektet kræver Node.js og npm.
 
 ```bash
 git clone https://github.com/monataherzadeh/spektrum.git
-```
-
-Naviger til projektmappen:
-
-```bash
 cd spektrum
-```
-
-Installer projektets dependencies:
-
-```bash
 npm install
-```
-
-Start den lokale udviklingsserver:
-
-```bash
 npm run dev
 ```
 
-Hjemmesiden kan nu tilgås på http://localhost:4321.
+Hjemmesiden kan herefter tilgås på http://localhost:4321.
 
 ## Kommandoer
 
 | Kommando | Funktion |
 | --- | --- |
-| `npm install` | Installerer dependencies |
 | `npm run dev` | Starter udviklingsserveren |
-| `npm run build` | Genererer et production build |
-| `npm run preview` | Viser det færdige build lokalt |
-| `npm audit` | Undersøger kendte sårbarheder |
-
+| `npm run build` | Bygger hjemmesiden til produktion |
+| `npm run preview` | Tester det færdige build lokalt |
 ## Deployment
 
 Projektet hostes på Netlify og er konfigureret med
